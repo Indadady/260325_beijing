@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>북경 3박 4일 비즈니스 및 문화 탐방</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter Font (Tailwind default) -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* Slate 50 */
+        }
+        /* Custom scrollbar for better aesthetics */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #10b981; /* Emerald 500 */
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #e2e8f0; /* Slate 200 */
+        }
+        /* Style for the timeline connection line */
+        .timeline-item {
+            position: relative;
+        }
+        .timeline-item:not(:last-child)::before {
+            content: '';
+            position: absolute;
+            top: 40px; /* Start below the marker */
+            bottom: -20px; /* Connect to the next item */
+            left: 38px;
+            width: 4px;
+            background-color: #9ca3af; /* Gray 400 */
+            z-index: 5;
+            border-radius: 2px;
+        }
+    </style>
+    <!-- Lucide Icons for visual elements -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <div id="app" class="min-h-screen bg-white">
+
+        <!-- 1. Header/Hero Section -->
+        <header class="relative bg-gray-900 text-white shadow-lg">
+            <!-- Background Image Placeholder for better visual quality -->
+            <div class="absolute inset-0 opacity-20 bg-cover bg-center" 
+                 style="background-image: url('https://omo-oss-image.thefastimg.com/portal-saas/new2022091908572640667/cms/image/af7663f5-116c-4c70-93f0-5c4b9274b8fd.png');">
+            </div>
+            
+            <div class="relative container mx-auto px-4 py-8 md:py-16 text-left z-10">
+                
+                <!-- Tourmaker Logo (Left Aligned and smaller) -->
+                <div class="mb-6 flex items-center">
+                    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHfgIX70O5k6Anuo0UgALIdaG9jSga9auHu3uyz0uEirylGPAJnjN_qQbvEGMUvPqUQf_g9FMNUHRxlDcUBf4vZ3Mpy4TnA9WxbmzWYK11gt2zuy_Irl4wctNFjcjLyPo0GPXV792o_J7L9guRMuDfeC1gy7USwywjYbECZgzcsHybuGRRAXAnO1eNmP8/s16000/logo.png"
+                         alt="Tourmaker Logo" class="h-10 md:h-12 max-w-full rounded-lg shadow-xl mr-4" 
+                         onerror="this.onerror=null; this.src='https://placehold.co/150x40/10b981/ffffff?text=Tourmaker'">
+                </div>
+                
+                <h1 class="text-4xl md:text-6xl font-extrabold mb-2 leading-tight text-emerald-300">
+                    북경 3박 4일 미래 에너지 로드맵
+                </h1>
+                <p class="text-xl md:text-3xl font-light text-blue-300 mb-6">
+                    CIHC & Clean Energy Expo 비즈니스 복합 탐방
+                </p>
+                <div class="bg-emerald-600 inline-block px-6 py-2 rounded-full text-lg font-semibold shadow-xl hover:bg-emerald-700 transition duration-300">
+                    <span data-lucide="calendar" class="inline-block mr-2 h-5 w-5 align-text-bottom"></span>
+                    2026.03.25 출발 예정
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content Container -->
+        <main class="container mx-auto px-4 py-12">
+
+            <!-- 2. Beijing City Overview -->
+            <section class="mb-16 p-6 bg-gray-50 rounded-xl shadow-lg border-l-4 border-gray-300">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6 flex items-center">
+                    <span data-lucide="city" class="mr-3 h-7 w-7 text-gray-500"></span>
+                    베이징 (北京) 개요: 비즈니스와 역사의 중심지
+                </h2>
+                <div class="overflow-x-auto">
+                    <table class="min-w-full divide-y divide-gray-200">
+                        <tbody class="bg-white divide-y divide-gray-200">
+                            <tr class="hover:bg-gray-50">
+                                <td class="px-6 py-3 whitespace-nowrap text-sm font-medium text-gray-900 w-1/3">중국어 표기</td>
+                                <td class="px-6 py-3 whitespace-nowrap text-sm text-gray-700">北京 (Běijīng) – "북쪽의 수도"</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="px-6 py-3 whitespace-nowrap text-sm font-medium text-gray-900">행정구역</td>
+                                <td class="px-6 py-3 whitespace-nowrap text-sm text-gray-700">직할시 (총 16개 행정구)</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="px-6 py-3 whitespace-nowrap text-sm font-medium text-gray-900">면적/인구</td>
+                                <td class="px-6 py-3 whitespace-nowrap text-sm text-gray-700">약 16,410 ㎢ (서울의 약 27배) / 약 2,170만 명</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="px-6 py-3 whitespace-nowrap text-sm font-medium text-gray-900">산업 중심</td>
+                                <td class="px-6 py-3 whitespace-nowrap text-sm text-gray-700">AI/ICT, 클린에너지, 바이오, 국영 대기업</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="px-6 py-3 whitespace-nowrap text-sm font-medium text-gray-900">주요 행사장</td>
+                                <td class="px-6 py-3 whitespace-nowrap text-sm text-gray-700">国家会议中心 (CNCC: China National Convention Center)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 3. Key Focus Section: Dual Expo (CIHC & CCEE) -->
+            <section class="mb-16 p-6 bg-emerald-50 rounded-xl shadow-inner border-l-4 border-emerald-500">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4 flex items-center">
+                    <span data-lucide="lightbulb" class="mr-3 h-7 w-7 text-emerald-500"></span>
+                    핵심 목적: 듀얼 에너지 전시회 참관
+                </h2>
+                <p class="text-gray-600 mb-6 leading-relaxed">
+                    이 일정은 **수소 에너지** 분야와 **태양광 클린 에너지**의 최신 트렌드와 기술을 파악할 수 있는 이중 전시회 참관을 주 목적으로 합니다. 
+                </p>
+
+                <!-- CIHC 2026 -->
+                <div class="mb-5 p-4 bg-white rounded-lg shadow-md border border-emerald-200">
+                    <h3 class="text-xl font-bold text-emerald-700 mb-2 flex items-center">
+                        <span data-lucide="zap" class="mr-2 h-5 w-5"></span>
+                        CIHC 2026 (수소 에너지)
+                    </h3>
+                    <p class="text-sm text-gray-600 mb-2">China International Hydrogen & Fuel Cell Technology and Equipment Exhibition</p>
+                    <div class="flex flex-wrap gap-x-4 text-sm text-gray-700">
+                        <span class="font-semibold">기간:</span> 2026.03.25 ~ 03.27
+                        <span class="font-semibold text-emerald-600">참관:</span> D.2 오전
+                        <span class="font-semibold">장소:</span> 北京国家会议中心(鸟巢北侧)
+                    </div>
+                </div>
+
+                <!-- China Clean Energy Expo 2026 -->
+                <div class="p-4 bg-white rounded-lg shadow-md border border-emerald-200">
+                    <h3 class="text-xl font-bold text-emerald-700 mb-2 flex items-center">
+                        <span data-lucide="sun" class="mr-2 h-5 w-5"></span>
+                        China Clean Energy Expo 2026 (태양광/클린 에너지)
+                    </h3>
+                    <p class="text-sm text-gray-600 mb-2">중국 클린 에너지 분야의 트렌드를 파악합니다.</p>
+                    <div class="flex flex-wrap gap-x-4 text-sm text-gray-700">
+                        <span class="font-semibold text-emerald-600">참관:</span> D.3 오후
+                        <span class="font-semibold">장소:</span> 北京国家会议中心
+                    </div>
+                </div>
+                
+                <p class="text-sm text-gray-500 mt-4 italic">
+                    <span data-lucide="info" class="inline-block mr-1 h-4 w-4 align-text-bottom"></span>
+                    참관 장소인 北京国家会议中心은 국제 박람회 및 포럼의 중심지입니다.
+                </p>
+                
+            </section>
+
+
+            <!-- 4. Itinerary Section -->
+            <section>
+                <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center">
+                    북경 3박 4일 상세 일정표
+                </h2>
+
+                <div class="space-y-12">
+                    <!-- Day 1 -->
+                    <div class="timeline-item flex relative">
+                        <!-- Date Marker -->
+                        <div class="flex-shrink-0 w-20 text-center relative z-10">
+                            <div class="text-2xl font-extrabold text-emerald-600 bg-white rounded-full border-4 border-emerald-100 p-2 shadow-lg">D.1</div>
+                        </div>
+                        <!-- Itinerary Card -->
+                        <div class="flex-grow ml-4 md:ml-8 p-6 bg-gray-50 rounded-xl shadow-lg transform hover:scale-[1.01] transition duration-300">
+                            <h3 class="text-xl font-bold text-gray-900 mb-3 border-b pb-2 border-emerald-200">
+                                인천 출발 & 북경 도착, 서태후의 별장 이화원
+                            </h3>
+                            <ul class="space-y-3">
+                                <li class="flex items-start text-gray-700">
+                                    <span data-lucide="plane" class="flex-shrink-0 mt-1 mr-2 h-5 w-5 text-emerald-500"></span>
+                                    인천 출발 후 북경 도착, 가이드 미팅 및 중식
+                                </li>
+                                <li class="flex items-start text-gray-700">
+                                    <span data-lucide="landmark" class="flex-shrink-0 mt-1 mr-2 h-5 w-5 text-emerald-500"></span>
+                                    **중국 4대 정원, 이화원 관람** (서태후의 여름 별장)
+                                </li>
+                                <li class="flex items-start text-gray-700">
+                                    <span data-lucide="hotel" class="flex-shrink-0 mt-1 mr-2 h-5 w-5 text-emerald-500"></span>
+                                    석식 (만찬식) 후 **명인국제호텔 5성급** 투숙 및 휴식
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Day 2 -->
+                    <div class="timeline-item flex relative">
+                        <!-- Date Marker -->
+                        <div class="flex-shrink-0 w-20 text-center relative z-10">
+                            <div class="text-2xl font-extrabold text-emerald-600 bg-white rounded-full border-4 border-emerald-100 p-2 shadow-lg">D.2</div>
+                        </div>
+                        <!-- Itinerary Card -->
+                        <div class="flex-grow ml-4 md:ml-8 p-6 bg-gray-50 rounded-xl shadow-lg transform hover:scale-[1.01] transition duration-300">
+                            <h3 class="text-xl font-bold text-gray-900 mb-3 border-b pb-2 border-emerald-200">
+                                CIHC 전시회 참관 (오전) & 만리장성 역사 탐방
+                            </h3>
+                            <ul class="space-y-3">
+                                <li class="flex items-start text-gray-700">
+                                    <span data-lucide="coffee" class="flex-shrink-0 mt-1 mr-2 h-5 w-5 text-emerald-500"></span>
+                                    호텔 조식 후
+                                </li>
+                                <li class="flex items-start font-semibold text-emerald-700 p-2 bg-emerald-100 rounded-md">
+                                    <span data-lucide="briefcase" class="flex-shrink-0 mt-1 mr-2 h-5 w-5 text-emerald-700"></span>
+                                    **CIHC 2026 참관 (오전)** - 수소에너지 관련 전시회 (北京国家会议中心)
+                                </li>
+                                <li class="flex items-start text-gray-700">
+                                    <span data-lucide="mountain" class="flex-shrink-0 mt-1 mr-2 h-5 w-5 text-emerald-500"></span>
+                                    세계적인 불가사의 **만리장성 (거용관-도보관람)**
+                                </li>
+                                <li class="flex items-start text-gray-700">
+                                    <span data-lucide="hotel" class="flex-shrink-0 mt-1 mr-2 h-5 w-5 text-emerald-500"></span>
+                                    호텔 투숙 및 휴식
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Day 3 -->
+                    <div class="timeline-item flex relative">
+                        <!-- Date Marker -->
+                        <div class="flex-shrink-0 w-20 text-center relative z-10">
+                            <div class="text-2xl font-extrabold text-emerald-600 bg-white rounded-full border-4 border-emerald-100 p-2 shadow-lg">D.3</div>
+                        </div>
+                        <!-- Itinerary Card -->
+                        <div class="flex-grow ml-4 md:ml-8 p-6 bg-gray-50 rounded-xl shadow-lg transform hover:scale-[1.01] transition duration-300">
+                            <h3 class="text-xl font-bold text-gray-900 mb-3 border-b pb-2 border-emerald-200">
+                                천안문/자금성 문화 & 클린 에너지 참관 (오후) & 휴식
+                            </h3>
+                            <ul class="space-y-3">
+                                <li class="flex items-start text-gray-700">
+                                    <span data-lucide="coffee" class="flex-shrink-0 mt-1 mr-2 h-5 w-5 text-emerald-500"></span>
+                                    호텔 조식 후
+                                </li>
+                                <li class="flex items-start text-gray-700">
+                                    <span data-lucide="gavel" class="flex-shrink-0 mt-1 mr-2 h-5 w-5 text-emerald-500"></span>
+                                    **천안문광장**, 세계문화유산 고대 황궁 **자금성**
+                                </li>
+                                <li class="flex items-start text-gray-700">
+                                    <span data-lucide="shopping-bag" class="flex-shrink-0 mt-1 mr-2 h-5 w-5 text-emerald-500"></span>
+                                    **전문대가 (자유시간) 및 중식**
+                                </li>
+                                <li class="flex items-start font-semibold text-emerald-700 p-2 bg-emerald-100 rounded-md">
+                                    <span data-lucide="briefcase" class="flex-shrink-0 mt-1 mr-2 h-5 w-5 text-emerald-700"></span>
+                                    **태양광/클린 에너지 참관 (오후)** - China Clean Energy Expo 2026 (北京国家会议中心)
+                                </li>
+                                <li class="flex items-start text-gray-700 font-semibold text-blue-700">
+                                    <span data-lucide="massage-chair" class="flex-shrink-0 mt-1 mr-2 h-5 w-5 text-blue-500"></span>
+                                    여행 피로 해소: **발 + 전신 마사지 (90분)**
+                                </li>
+                                <li class="flex items-start text-gray-700">
+                                    <span data-lucide="hotel" class="flex-shrink-0 mt-1 mr-2 h-5 w-5 text-emerald-500"></span>
+                                    석식 후 호텔 투숙 및 휴식
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Day 4 -->
+                    <div class="timeline-item flex relative">
+                        <!-- Date Marker -->
+                        <div class="flex-shrink-0 w-20 text-center relative z-10">
+                            <div class="text-2xl font-extrabold text-emerald-600 bg-white rounded-full border-4 border-emerald-100 p-2 shadow-lg">D.4</div>
+                        </div>
+                        <!-- Itinerary Card -->
+                        <div class="flex-grow ml-4 md:ml-8 p-6 bg-gray-50 rounded-xl shadow-lg transform hover:scale-[1.01] transition duration-300">
+                            <h3 class="text-xl font-bold text-gray-900 mb-3 border-b pb-2 border-emerald-200">
+                                북경 출발 & 인천 도착
+                            </h3>
+                            <ul class="space-y-3">
+                                <li class="flex items-start text-gray-700">
+                                    <span data-lucide="bus" class="flex-shrink-0 mt-1 mr-2 h-5 w-5 text-emerald-500"></span>
+                                    호텔 조식 후 공항으로 이동 및 국제선 탑승 수속
+                                </li>
+                                <li class="flex items-start text-gray-700 font-semibold">
+                                    <span data-lucide="plane" class="flex-shrink-0 mt-1 mr-2 h-5 w-5 text-emerald-500"></span>
+                                    북경 출발 후 인천 도착
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+            
+            <!-- 5. Key Logistics: Hotel & Airline -->
+            <section class="mt-16 pt-8 border-t-2 border-gray-200">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6 text-center">
+                    주요 로지스틱스 정보: 항공 및 숙소
+                </h2>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <!-- Hotel Information -->
+                    <div class="p-6 bg-yellow-50 rounded-xl shadow-lg border-t-4 border-yellow-500">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4 flex items-center">
+                            <span data-lucide="hotel" class="mr-3 h-6 w-6 text-yellow-600"></span>
+                            예정 호텔: 명인국제호텔 (Celebrity International Grand Hotel)
+                        </h3>
+                        <!-- Hotel Image Placeholder -->
+                        <img src="https://ac-a.static.booking.cn/xdata/images/hotel/max500/41647918.jpg?hp=1&k=8d957fd0945dd3b3b405a504754017e8bf89e6b5be09f1dba32968a92bd19a96&o=" 
+                             alt="명인국제호텔 로비" class="w-full h-40 object-cover rounded-lg mb-4 shadow-md"
+                             onerror="this.onerror=null; this.src='https://placehold.co/500x200/fcd34d/374151?text=Hotel+Image'">
+                        <p class="text-sm text-gray-700 mb-3"><span class="font-semibold">등급/특징:</span> 5성급 수준의 비즈니스 숙소</p>
+                        <ul class="space-y-2 text-sm text-gray-700">
+                            <li class="flex items-start">
+                                <span data-lucide="map-pin" class="flex-shrink-0 mt-1 mr-2 h-4 w-4 text-yellow-600"></span>
+                                <span class="font-semibold">주소:</span> 北京市朝阳区安立路99号 (올림픽공원 인접)
+                            </li>
+                            <li class="flex items-start">
+                                <span data-lucide="check-circle" class="flex-shrink-0 mt-1 mr-2 h-4 w-4 text-green-600"></span>
+                                <span class="font-semibold">주요 장점:</span> 국가회의센터 등 행사장 접근성이 매우 용이함. 비즈니스 설비 완비.
+                            </li>
+                            <li class="flex items-start">
+                                <span data-lucide="alert-triangle" class="flex-shrink-0 mt-1 mr-2 h-4 w-4 text-red-600"></span>
+                                <span class="font-semibold text-red-700">유의사항:</span> 전시회 시즌에는 교통 혼잡 가능성 높음. 조기 예약 권장.
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Airline Information -->
+                    <div class="p-6 bg-blue-50 rounded-xl shadow-lg border-t-4 border-blue-500">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4 flex items-center">
+                            <span data-lucide="plane" class="mr-3 h-6 w-6 text-blue-600"></span>
+                            항공사: 대한항공 (Korean Air)
+                        </h3>
+                        <!-- Airline Logo Placeholder -->
+                        <img src="https://www.aerotime.aero/images/2025/03/KEE-32.jpg" 
+                             alt="대한항공 로고" class="w-full h-40 object-cover rounded-lg mb-4 shadow-md"
+                             onerror="this.onerror=null; this.src='https://placehold.co/500x200/3b82f6/ffffff?text=KOREAN+AIR'">
+                        <p class="text-sm text-gray-700 mb-3"><span class="font-semibold">IATA 코드:</span> KE / <span class="font-semibold">얼라이언스:</span> SkyTeam (창립 회원사)</p>
+                        <ul class="space-y-2 text-sm text-gray-700">
+                            <li class="flex items-start">
+                                <span data-lucide="map-pin" class="flex-shrink-0 mt-1 mr-2 h-4 w-4 text-blue-600"></span>
+                                <span class="font-semibold">본사:</span> 대한민국 서울특별시 강서구 (김포공항 인근)
+                            </li>
+                            <li class="flex items-start">
+                                <span data-lucide="award" class="flex-shrink-0 mt-1 mr-2 h-4 w-4 text-green-600"></span>
+                                <span class="font-semibold">주요 특징:</span> 항공 서비스 품질 평가 5성 항공사 등급 획득. 국제 여객 및 화물 강세.
+                            </li>
+                            <li class="flex items-start">
+                                <span data-lucide="briefcase" class="flex-shrink-0 mt-1 mr-2 h-4 w-4 text-blue-600"></span>
+                                <span class="font-semibold">브랜드:</span> 2025년 대형 브랜드 리뉴얼 발표.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- 6. Pre-Departure Checklist & Emergency Contacts -->
+            <section class="mt-16 pt-8 border-t-2 border-gray-200">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6 text-center">
+                    출발 전 필수 준비 사항 및 중요 안내
+                </h2>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    
+                    <!-- Checklist -->
+                    <div class="p-6 bg-red-50 rounded-xl shadow-lg border-t-4 border-red-500">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4 flex items-center">
+                            <span data-lucide="list-checks" class="mr-3 h-6 w-6 text-red-600"></span>
+                            필수 체크리스트
+                        </h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li class="flex items-center"><span data-lucide="check" class="flex-shrink-0 mr-2 h-5 w-5 text-green-600"></span> 여권 (**유효기간 6개월 이상**)</li>
+                            <li class="flex items-center"><span data-lucide="check" class="flex-shrink-0 mr-2 h-5 w-5 text-green-600"></span> 항공권 (E-티켓), 여행자 보험증</li>
+                            <li class="flex items-center"><span data-lucide="check" class="flex-shrink-0 mr-2 h-5 w-5 text-green-600"></span> 신용카드 및 현금 (중국 위안)</li>
+                            <li class="flex items-center"><span data-lucide="check" class="flex-shrink-0 mr-2 h-5 w-5 text-green-600"></span> 멀티 어댑터 (**필수**)</li>
+                            <li class="flex items-center"><span data-lucide="check" class="flex-shrink-0 mr-2 h-5 w-5 text-green-600"></span> 전시회 및 비즈니스용 복장 1벌 (비즈니스 캐주얼 권장)</li>
+                            <li class="flex items-center"><span data-lucide="check" class="flex-shrink-0 mr-2 h-5 w-5 text-green-600"></span> 개인 상비약, 편한 의류 및 신발</li>
+                        </ul>
+                    </div>
+
+                    <!-- Important Notices & Emergency Contacts -->
+                    <div class="p-6 bg-indigo-50 rounded-xl shadow-lg border-t-4 border-indigo-500">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4 flex items-center">
+                            <span data-lucide="megaphone" class="mr-3 h-6 w-6 text-indigo-600"></span>
+                            중요 안내 및 연락망
+                        </h3>
+                        
+                        <!-- 현지 생활 필수 정보 (추가된 섹션) -->
+                        <div class="mb-4 p-3 bg-white rounded-lg border border-indigo-200">
+                            <h4 class="font-bold text-indigo-700 mb-2 flex items-center">
+                                <span data-lucide="smartphone" class="flex-shrink-0 mr-2 h-5 w-5"></span>
+                                현지 생활 필수 정보 (결제 & 인터넷)
+                            </h4>
+                            <ul class="space-y-2 text-sm text-gray-700">
+                                <li class="flex items-start">
+                                    <span data-lucide="wallet" class="flex-shrink-0 mt-1 mr-2 h-4 w-4 text-red-600"></span>
+                                    **결제:** **위챗페이/알리페이**가 주 결제 수단입니다. 현금/신용카드 사용처가 매우 제한적이므로, 한국에서 모바일 페이를 미리 연동하거나 소액 현금을 준비하세요.
+                                </li>
+                                <li class="flex items-start">
+                                    <span data-lucide="wifi-off" class="flex-shrink-0 mt-1 mr-2 h-4 w-4 text-red-600"></span>
+                                    **인터넷:** 카카오톡, 네이버, 유튜브 등 국내 주요 서비스는 **사용 제한**이 있습니다. VPN 사용이 필수적이므로, 한국에서 미리 준비하여 설치해 주세요.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Notices -->
+                        <div class="mb-4 space-y-2 text-sm text-gray-700 border-t pt-4">
+                            <h4 class="font-bold text-indigo-700 mb-2">여행 일반 중요 사항</h4>
+                            <p class="flex items-start"><span data-lucide="alert-circle" class="flex-shrink-0 mt-1 mr-2 h-4 w-4 text-red-600"></span> **여권 유효기간:** 반드시 6개월 이상 남아야 합니다.</p>
+                            <p class="flex items-start"><span data-lucide="alert-circle" class="flex-shrink-0 mt-1 mr-2 h-4 w-4 text-red-600"></span> **전압:** 220V 동일하나 콘센트 모양 다름. 멀티 어댑터 필요.</p>
+                            <p class="flex items-start"><span data-lucide="alert-circle" class="flex-shrink-0 mt-1 mr-2 h-4 w-4 text-red-600"></span> **수하물:** 액체류는 위탁, 보조배터리는 반드시 기내용 가방에.</p>
+                            <p class="flex items-start"><span data-lucide="alert-circle" class="flex-shrink-0 mt-1 mr-2 h-4 w-4 text-red-600"></span> **식수:** 현지 수돗물은 식수로 부적합. 생수 구입 권장.</p>
+                            <p class="flex items-start"><span data-lucide="alert-circle" class="flex-shrink-0 mt-1 mr-2 h-4 w-4 text-red-600"></span> **실내 금연:** 모든 실내 공공장소는 금연입니다.</p>
+                        </div>
+
+                        <!-- Contacts -->
+                        <div class="mt-6 border-t pt-4">
+                            <h4 class="font-bold text-lg text-indigo-700 mb-2">투어메이커 비상 연락망</h4>
+                            <ul class="space-y-1 text-sm text-gray-800">
+                                <li><span class="font-semibold text-gray-600">이재명 대표:</span> 010-9443-7881</li>
+                                <li><span class="font-semibold text-gray-600">조혁 이사:</span> 010-4249-4026</li>
+                            </ul>
+                            <h4 class="font-bold text-lg text-indigo-700 mt-3 mb-2">현지 긴급 연락처</h4>
+                            <ul class="space-y-1 text-sm text-gray-800">
+                                <li><span class="font-semibold text-gray-600">긴급 구조 (통합):</span> 110 (경찰), 120 (구급) - *중국 본토 기준*</li>
+                                <li><span class="font-semibold text-gray-600">영사콜센터 (24시간):</span> +82-2-3210-0404</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- 7. Footer (Rounded Logo Added) -->
+        <footer class="bg-gray-800 text-gray-400 py-6 mt-12">
+            <div class="container mx-auto px-4 text-center">
+                <!-- Rounded Logo -->
+                <div class="mb-4">
+                    <img src="https://blogger.googleusercontent.com/img/a/AVvXsEjQBGmbRZSfcU7AIPmisVYlCR24VG7y7xMaAub4ATS3EdWCAEprPNdpTkv8usHeEVcMBA5bl4-AxojVghOr2wZzg5n0L4CPvyRGMRD8HrTotyeBsRbMWO8VpUGGLOW15QWiaAWyWcPax6W9VzrjVBQ5Dd6dyZCzkpDUGm4vsx5ayk9cIAs3xLFRNUpYHuw=s16000"
+                         alt="Tourmaker Round Logo" class="mx-auto h-12 w-12 rounded-full shadow-lg"
+                         onerror="this.onerror=null; this.src='https://placehold.co/48x48/10b981/ffffff?text=TM'">
+                </div>
+                
+                <p class="text-sm">
+                    본 일정은 투어메이커가 기획한 2026년 CIHC 및 클린 에너지 전시회 연계 비즈니스 탐방 프로그램입니다.
+                </p>
+                <p class="text-xs mt-1">
+                    기획 및 문의: 투어메이커 (이재명 대표, 조혁 이사) | All rights reserved by Tourmaker.
+                </p>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- Initialize Lucide Icons -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            lucide.createIcons();
+        });
+    </script>
+</body>
+</html>
