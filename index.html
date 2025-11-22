@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>북경 3박 4일 비즈니스 및 문화 탐방</title>
+    <title>북경 3박 4일 비즈니스 및 문화 탐방 - 미래 에너지 로드맵</title>
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Inter Font (Tailwind default) -->
@@ -39,6 +39,19 @@
             z-index: 5;
             border-radius: 2px;
         }
+        /* Style for the emphasized business activity */
+        .business-focus {
+            background-color: #d1fae5; /* Emerald 100 */
+            border: 2px solid #059669; /* Emerald 600 */
+            padding: 0.75rem;
+            border-radius: 0.5rem;
+            font-weight: 600;
+            color: #065f46; /* Emerald 900 */
+        }
+        /* Style for the cultural/business insight box */
+        .insight-box {
+            @apply text-sm text-blue-800 p-3 bg-blue-100 rounded-md border-l-4 border-blue-400 mt-2;
+        }
     </style>
     <!-- Lucide Icons for visual elements -->
     <script src="https://unpkg.com/lucide@latest"></script>
@@ -56,7 +69,7 @@
             
             <div class="relative container mx-auto px-4 py-8 md:py-16 text-left z-10">
                 
-                <!-- Tourmaker Logo (Left Aligned and smaller) -->
+                <!-- Tourmaker Logo (Left Aligned and smaller) - REVERTED TO HORIZONTAL LOGO -->
                 <div class="mb-6 flex items-center">
                     <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHfgIX70O5k6Anuo0UgALIdaG9jSga9auHu3uyz0uEirylGPAJnjN_qQbvEGMUvPqUQf_g9FMNUHRxlDcUBf4vZ3Mpy4TnA9WxbmzWYK11gt2zuy_Irl4wctNFjcjLyPo0GPXV792o_J7L9guRMuDfeC1gy7USwywjYbECZgzcsHybuGRRAXAnO1eNmP8/s16000/logo.png"
                          alt="Tourmaker Logo" class="h-10 md:h-12 max-w-full rounded-lg shadow-xl mr-4" 
@@ -113,15 +126,30 @@
                 </div>
             </section>
 
-            <!-- 3. Key Focus Section: Dual Expo (CIHC & CCEE) -->
+            <!-- 3. Key Focus Section: Dual Expo (CIHC & CCEE) - STRATEGY ADDED -->
             <section class="mb-16 p-6 bg-emerald-50 rounded-xl shadow-inner border-l-4 border-emerald-500">
                 <h2 class="text-3xl font-bold text-gray-800 mb-4 flex items-center">
                     <span data-lucide="lightbulb" class="mr-3 h-7 w-7 text-emerald-500"></span>
-                    핵심 목적: 듀얼 에너지 전시회 참관
+                    핵심 목적: 듀얼 에너지 전시회 참관 전략
                 </h2>
                 <p class="text-gray-600 mb-6 leading-relaxed">
-                    이 일정은 **수소 에너지** 분야와 **태양광 클린 에너지**의 최신 트렌드와 기술을 파악할 수 있는 이중 전시회 참관을 주 목적으로 합니다. 
+                    이 일정은 **수소 에너지** 분야와 **태양광 클린 에너지**의 최신 트렌드와 기술을 파악할 수 있는 이중 전시회 참관을 주 목적으로 하며, **중국의 에너지 전환 로드맵**을 깊이 이해하는 데 초점을 맞춥니다.
                 </p>
+                
+                <!-- NEW: Strategic Focus Points -->
+                <div class="bg-white p-5 rounded-lg shadow-md mb-6 border border-emerald-300">
+                    <h3 class="text-xl font-bold text-emerald-700 mb-3 flex items-center">
+                        <span data-lucide="trending-up" class="mr-2 h-5 w-5"></span>
+                        ⭐ 참관 전략: 중점 관전 포인트
+                    </h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-700 ml-4">
+                        <li>**수소 에너지:** 수소 생산(그린/블루) 기술 동향, 연료 전지 스택 및 시스템의 중국 내 상용화 속도, 수소 운송/저장 인프라 솔루션.</li>
+                        <li>**클린 에너지:** 대규모 태양광 프로젝트를 위한 인버터 및 ESS 통합 솔루션, 중국의 태양광/풍력 융합 기술 발전 수준.</li>
+                        <li>**공급망:** 핵심 부품 국산화 현황 및 해외 시장 진출을 위한 중국 기업의 파트너십 전략.</li>
+                    </ul>
+                </div>
+                <!-- END NEW -->
+
 
                 <!-- CIHC 2026 -->
                 <div class="mb-5 p-4 bg-white rounded-lg shadow-md border border-emerald-200">
@@ -133,8 +161,12 @@
                     <div class="flex flex-wrap gap-x-4 text-sm text-gray-700">
                         <span class="font-semibold">기간:</span> 2026.03.25 ~ 03.27
                         <span class="font-semibold text-emerald-600">참관:</span> D.2 오전
-                        <span class="font-semibold">장소:</span> 北京国家会议中心(鸟巢北侧)
+                        <span class="font-semibold">장소:</span> 北京国家会议中心
                     </div>
+                    <a href="#" class="mt-3 inline-flex items-center text-sm font-semibold text-blue-600 hover:text-blue-800 transition duration-150">
+                        <span data-lucide="map" class="mr-1 h-4 w-4"></span>
+                        공식 부스 배치도/주요 참가사 목록 보기 (링크 예정)
+                    </a>
                 </div>
 
                 <!-- China Clean Energy Expo 2026 -->
@@ -146,13 +178,13 @@
                     <p class="text-sm text-gray-600 mb-2">중국 클린 에너지 분야의 트렌드를 파악합니다.</p>
                     <div class="flex flex-wrap gap-x-4 text-sm text-gray-700">
                         <span class="font-semibold text-emerald-600">참관:</span> D.3 오후
-                        <span class="font-semibold">장소:</span> 北京国家会议中心
+                        <span class="font-semibold">장소:</span> 北京国家회의센터
                     </div>
                 </div>
                 
                 <p class="text-sm text-gray-500 mt-4 italic">
                     <span data-lucide="info" class="inline-block mr-1 h-4 w-4 align-text-bottom"></span>
-                    참관 장소인 北京国家会议中心은 국제 박람회 및 포럼의 중심지입니다.
+                    참관 장소인 北京国家会议中心은 비즈니스에 최적화된 국제 박람회 및 포럼의 중심지입니다.
                 </p>
                 
             </section>
@@ -161,7 +193,7 @@
             <!-- 4. Itinerary Section -->
             <section>
                 <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center">
-                    북경 3박 4일 상세 일정표
+                    북경 3박 4일 상세 일정표 & 비즈니스 인사이트
                 </h2>
 
                 <div class="space-y-12">
@@ -184,6 +216,10 @@
                                 <li class="flex items-start text-gray-700">
                                     <span data-lucide="landmark" class="flex-shrink-0 mt-1 mr-2 h-5 w-5 text-emerald-500"></span>
                                     **중국 4대 정원, 이화원 관람** (서태후의 여름 별장)
+                                </li>
+                                <!-- Insight Added -->
+                                <li class="insight-box">
+                                    <span class="font-bold">✨ 인사이트:</span> 청나라 황실의 예술과 건축의 정점을 체험하며, 중국 **소수 엘리트 계층의 문화와 취향**을 간접적으로 이해하는 배경 지식을 쌓습니다.
                                 </li>
                                 <li class="flex items-start text-gray-700">
                                     <span data-lucide="hotel" class="flex-shrink-0 mt-1 mr-2 h-5 w-5 text-emerald-500"></span>
@@ -209,13 +245,18 @@
                                     <span data-lucide="coffee" class="flex-shrink-0 mt-1 mr-2 h-5 w-5 text-emerald-500"></span>
                                     호텔 조식 후
                                 </li>
-                                <li class="flex items-start font-semibold text-emerald-700 p-2 bg-emerald-100 rounded-md">
-                                    <span data-lucide="briefcase" class="flex-shrink-0 mt-1 mr-2 h-5 w-5 text-emerald-700"></span>
-                                    **CIHC 2026 참관 (오전)** - 수소에너지 관련 전시회 (北京国家会议中心)
+                                <!-- Business Focus Style Applied -->
+                                <li class="business-focus flex items-start">
+                                    <span data-lucide="briefcase" class="flex-shrink-0 mt-1 mr-2 h-5 w-5 text-emerald-900"></span>
+                                    **CIHC 2026 참관 (오전):** 수소 에너지 분야 **핵심 비즈니스 미팅** 및 기술 동향 파악 (北京国家会议中心)
                                 </li>
                                 <li class="flex items-start text-gray-700">
                                     <span data-lucide="mountain" class="flex-shrink-0 mt-1 mr-2 h-5 w-5 text-emerald-500"></span>
                                     세계적인 불가사의 **만리장성 (거용관-도보관람)**
+                                </li>
+                                <!-- Insight Added -->
+                                <li class="insight-box">
+                                    <span class="font-bold">✨ 인사이트:</span> 인류 역사상 가장 거대한 **국가 인프라 프로젝트**의 상징. 고대 중국의 **거대한 추진력**과 **자원 동원 능력**을 체험하며 현대 중국의 대형 프로젝트 실행력을 간접적으로 유추합니다.
                                 </li>
                                 <li class="flex items-start text-gray-700">
                                     <span data-lucide="hotel" class="flex-shrink-0 mt-1 mr-2 h-5 w-5 text-emerald-500"></span>
@@ -245,13 +286,18 @@
                                     <span data-lucide="gavel" class="flex-shrink-0 mt-1 mr-2 h-5 w-5 text-emerald-500"></span>
                                     **천안문광장**, 세계문화유산 고대 황궁 **자금성**
                                 </li>
+                                <!-- Insight Added -->
+                                <li class="insight-box">
+                                    <span class="font-bold">✨ 인사이트:</span> **황제 중심의 엄격한 중앙집권적 통치 구조**와 천하 통치 철학이 담긴 공간입니다. 현대 중국 공공 영역의 리더십과 정책 결정 구조의 근간을 이해하는 데 도움이 됩니다.
+                                </li>
                                 <li class="flex items-start text-gray-700">
                                     <span data-lucide="shopping-bag" class="flex-shrink-0 mt-1 mr-2 h-5 w-5 text-emerald-500"></span>
                                     **전문대가 (자유시간) 및 중식**
                                 </li>
-                                <li class="flex items-start font-semibold text-emerald-700 p-2 bg-emerald-100 rounded-md">
-                                    <span data-lucide="briefcase" class="flex-shrink-0 mt-1 mr-2 h-5 w-5 text-emerald-700"></span>
-                                    **태양광/클린 에너지 참관 (오후)** - China Clean Energy Expo 2026 (北京国家会议中心)
+                                <!-- Business Focus Style Applied -->
+                                <li class="business-focus flex items-start">
+                                    <span data-lucide="briefcase" class="flex-shrink-0 mt-1 mr-2 h-5 w-5 text-emerald-900"></span>
+                                    **China Clean Energy Expo 2026 참관 (오후):** 태양광 및 클린 에너지 분야 **트렌드 파악** 및 네트워킹 (北京国家회의센터)
                                 </li>
                                 <li class="flex items-start text-gray-700 font-semibold text-blue-700">
                                     <span data-lucide="massage-chair" class="flex-shrink-0 mt-1 mr-2 h-5 w-5 text-blue-500"></span>
@@ -434,13 +480,14 @@
 
         </main>
 
-        <!-- 7. Footer (Rounded Logo Added) -->
+        <!-- 7. Footer (Rounded Logo Added) - Static Image Maintained -->
         <footer class="bg-gray-800 text-gray-400 py-6 mt-12">
             <div class="container mx-auto px-4 text-center">
-                <!-- Rounded Logo -->
+                <!-- Tourmaker Logo (Static Round Image) -->
                 <div class="mb-4">
                     <img src="https://blogger.googleusercontent.com/img/a/AVvXsEjQBGmbRZSfcU7AIPmisVYlCR24VG7y7xMaAub4ATS3EdWCAEprPNdpTkv8usHeEVcMBA5bl4-AxojVghOr2wZzg5n0L4CPvyRGMRD8HrTotyeBsRbMWO8VpUGGLOW15QWiaAWyWcPax6W9VzrjVBQ5Dd6dyZCzkpDUGm4vsx5ayk9cIAs3xLFRNUpYHuw=s16000"
-                         alt="Tourmaker Round Logo" class="mx-auto h-12 w-12 rounded-full shadow-lg"
+                         alt="Tourmaker Round Logo" 
+                         class="mx-auto h-12 w-12 rounded-full shadow-lg"
                          onerror="this.onerror=null; this.src='https://placehold.co/48x48/10b981/ffffff?text=TM'">
                 </div>
                 
